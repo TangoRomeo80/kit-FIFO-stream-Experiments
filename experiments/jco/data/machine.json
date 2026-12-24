@@ -1,0 +1,15 @@
+{
+  "processor": "AMD Ryzen 7 5700X 8-Core Processor             ",
+  "logicalCPUs": 16,
+  "memoryBytes": 34282012672,
+  "os": "Windows 11 Pro",
+  "release": "10.0.26200",
+  "architecture": "x64",
+  "node": "v24.13.1",
+  "v8": "13.6.233.17-node.40",
+  "clock": "process.hrtime.bigint",
+  "peak": "maxRSS (KiB)",
+  "warmups": 4,
+  "replicates": 11,
+  "shuffleSeed": 9700521
+}

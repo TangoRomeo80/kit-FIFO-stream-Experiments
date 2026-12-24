@@ -1,0 +1,2 @@
+recipe,n,words,packings,positive,lowerTight,lowerViolated,largestMinimum,nonconcave
+AAABB,17,131072,409116,835,835,0,1,6
